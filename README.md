@@ -2,6 +2,8 @@
 
 마인크래프트 Java NOVA 서버의 공개 가이드 사이트입니다. `index.html`, `style.css`, `lobby-map.png`만으로 실행되는 정적 페이지입니다.
 
+친구용 Minecraft Java 접속 주소: `mcgraw-lux.tun.ply.gg`
+
 ## GitHub Pages 게시
 
 이 저장소를 GitHub에 공개로 올린 후 **Settings → Pages → Build and deployment → Deploy from a branch**에서 `main` 브랜치의 `/ (root)`를 선택합니다. 게시 주소는 `https://<GitHub 사용자명>.github.io/<저장소명>/`입니다.
